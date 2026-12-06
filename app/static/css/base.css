@@ -45,6 +45,48 @@
   --shadow: 0 4px 16px rgba(0, 0, 0, .10);
 }
 
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0B1220;
+  --surface: #111B2E;
+  --border: #243049;
+  --text-primary: #E2E8F0;
+  --text-secondary: #94A3B8;
+  --text-muted: #64748B;
+  --nav-bg: #020617;
+  --accent-light: #0F2F2C;
+  --danger-light: #3B1518;
+  --warning-light: #3A2A0A;
+  --success-light: #0E2A1A;
+  --info-light: #0F1E3D;
+  --purple-light: #241A44;
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, .5);
+  --shadow: 0 4px 16px rgba(0, 0, 0, .6);
+}
+
+.tema-toggle {
+  margin-left: auto;
+  width: 34px;
+  height: 34px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  color: var(--nav-text);
+  border: 1px solid rgba(255, 255, 255, .2);
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+
+.tema-toggle:hover {
+  background: rgba(255, 255, 255, .1);
+}
+
+.tema-toggle svg {
+  width: 18px;
+  height: 18px;
+}
+
 /* ── Reset ── */
 *,
 *::before,
@@ -57,9 +99,9 @@
 body {
   font-family: 'Inter', sans-serif;
   font-size: 14px;
-  color: #0F172A;
   color: var(--text-primary);
-  background: #F8FAFC;
+  color: var(--text-primary);
+  background: var(--bg);
   background: var(--bg);
   min-height: 100vh;
 }
@@ -280,7 +322,7 @@ thead th {
   color: var(--text-secondary);
   text-transform: uppercase;
   letter-spacing: .05em;
-  background: #F8FAFC;
+  background: var(--bg);
   border-bottom: 1px solid var(--border);
   white-space: nowrap;
 }
@@ -295,7 +337,7 @@ tbody tr:last-child {
 }
 
 tbody tr:hover {
-  background: #F8FAFC;
+  background: var(--bg);
 }
 
 tbody tr.clicavel {
@@ -491,7 +533,7 @@ tbody td {
   justify-content: flex-end;
   padding: 1rem;
   border-top: 1px solid var(--border);
-  background: #F8FAFC;
+  background: var(--bg);
   border-radius: 0 0 var(--radius-lg) var(--radius-lg);
 }
 
@@ -611,7 +653,7 @@ tbody td {
 .form-rodape {
   padding: 1rem;
   border-top: 1px solid var(--border);
-  background: #F8FAFC;
+  background: var(--bg);
   display: flex;
   flex-direction: column;
   align-items: stretch;
@@ -693,7 +735,7 @@ tbody td {
 .auth-card-rodape {
   padding: 1.25rem;
   border-top: 1px solid var(--border);
-  background: #F8FAFC;
+  background: var(--bg);
   text-align: center;
   font-size: .85rem;
   color: var(--text-secondary);

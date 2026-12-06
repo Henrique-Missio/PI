@@ -3,6 +3,9 @@ let dadosAtivos = null;
 let graficoAtivo = null;
 let tipoGrafico  = "barras";
 
+const _escuro = document.documentElement.getAttribute("data-theme") === "dark";
+Chart.defaults.color = _escuro ? "#CBD5E1" : "#64748B";
+window.addEventListener("temamudou", () => location.reload());
 const btnGerar    = document.getElementById("btn-gerar");
 const btnBaixar   = document.getElementById("btn-baixar");
 const fPeriodo    = document.getElementById("f-periodo");
