@@ -7,6 +7,14 @@
     <title>Pids Tech — Redefinir Senha</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='css/base.css') }}" />
     <link rel="stylesheet" href="{{ url_for('static', filename='css/redefinir-senha.css') }}" />
+<script>
+  (function () {
+    var t = null;
+    try { t = localStorage.getItem("tema"); } catch (e) {}
+    if (!t) t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    document.documentElement.setAttribute("data-theme", t);
+  })();
+</script>
 </head>
 
 <body>
@@ -56,6 +64,7 @@
     </div>
 
     <script src="{{ url_for('static', filename='redefinir-senha.js') }}"></script>
+<script src="{{ url_for('static', filename='tema.js') }}"></script>
 </body>
 
 </html>
